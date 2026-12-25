@@ -1,0 +1,12 @@
+# Compiled C binaries
+server
+master
+client
+*.out
+*.exe
+*.o
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
